@@ -1,6 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
 
 
+@media (max-width: 1024px) {
+    .btn__menu {
+        display: block;
+    }
+}
+
 .span {
     color: #6415ff;
 }
@@ -76,6 +82,11 @@ landing {
     padding: 40px;
 }
 
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+
 .row {
     width: 100%;
     max-width: 1280px;
@@ -114,12 +125,15 @@ NAVBAR ↓
 
 nav {
     display: flex;
-    padding-top: 41px;
+    padding-top: 32px;
+    padding-left: 0;
 }
 
 .nav__row {
     display: flex;
     justify-content: space-between;
+    padding-right: 0%;
+    
 }
 
 .nav__logo {
@@ -127,24 +141,58 @@ nav {
     align-items: center;
     margin: 8px 0;
     padding-bottom: 4px;
+    justify-content: flex-end;
 }
 
 
 .nav__logo--title {
     font-size: 28px;
     font-weight: 900;
-    margin: 0 0 0 12px;
-    padding: 0 0 2px;
+    margin: 12px;
+    padding: 2px;
     letter-spacing: 0.6px;
     
 }
 
-
 .nav__logo--img {
-    width: 50px;
-    height: 50px;
+    width: 40px;
+    height: 40px;
 }
 
+.img {
+    width: 100%;
+}
+
+.nav__links {
+    display: flex;
+    align-items: center;
+    padding-bottom: 2px;
+    text-decoration: solid;
+}
+
+.nav__link {
+    font-size: 14px;
+    font-weight: 600;
+    padding-top: 4px;
+    letter-spacing: 0 35px;
+    position: relative;
+    transition: all 300ms;
+    margin: 0 24px;
+    align-items: right;
+}
+
+.nav___link--primary {
+    margin: 0;
+    padding: 10px 32px;
+    margin-top: 2px;
+    border-radius: 9999px;
+    color: white;
+    background-color: #6415ff;
+    line-height: 1.5;
+    border: none;
+    width: auto;
+    transform: all 300ms;
+}
 
 .btn__menu {
     display: none;
@@ -214,6 +262,7 @@ nav {
 }
 
 
+
 /* 
 
 HEADER / ABOUT US ↓
@@ -227,10 +276,19 @@ header .row {
     justify-content: space-between;
 }
 
+.h1 {
+    font-size: 48px;
+    color: #1a202c;
+    line-height: 1.25;
+}
+
+
 
 .header__img {
     width: 100%;
     height: auto;
+    display: flex;
+    
 }
 
 .header__customers {
@@ -253,6 +311,17 @@ header .row {
 .header__img--wrapper {
     opacity: 0.5;
 }
+
+
+.header__para {
+    margin: 32px 0;
+}
+
+.header__email--input {
+}
+
+
+
 
 /* 
 
